@@ -5,142 +5,669 @@
     <link>https://www.opentix.life/topic/1378018195831590913</link>
     <description>OPENTIX 兩廳院文化生活 每週新上架節目</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 12 Nov 2026 21:29:57 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 21:28:30 +0800</lastBuildDate>
     <item>
-      <title>鯨嶼紀—一座島嶼的藍色奇遇</title>
-      <link>https://www.opentix.life/event/2117448603588857857</link>
-      <guid isPermaLink="false">35b1d381f2006661a8aaa03368e4bd07</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
-      <description>🎭 類別：其他
-📅 演出時間：2026/12/19 14:30
-📍 城市：高雄
-🎟 票價：$300
-👶 限制：普遍級</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794221855998lZQTbXZp4H.png&quot; alt=&quot;鯨嶼紀—一座島嶼的藍色奇遇&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：其他
-📅 演出時間：2026/12/19 14:30
-📍 城市：高雄
-🎟 票價：$300
-👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117448603588857857&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/1794221855998lZQTbXZp4H.png" medium="image"/>
-    </item>
-    <item>
-      <title>《有聲之年，聽古典》古典音樂台30週年沙龍音樂會</title>
-      <link>https://www.opentix.life/event/2117550974971092993</link>
-      <guid isPermaLink="false">b935603d8093d52f03f0e530f9a1b5e9</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
-      <description>🎭 類別：音樂
-📅 演出時間：2026/12/19 14:30
-📍 城市：臺中
-🎟 票價：$3,000 - $5,000
-👶 限制：普遍級</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17936984384717rkbitKC7K.png&quot; alt=&quot;《有聲之年，聽古典》古典音樂台30週年沙龍音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
-📅 演出時間：2026/12/19 14:30
-📍 城市：臺中
-🎟 票價：$3,000 - $5,000
-👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117550974971092993&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/17936984384717rkbitKC7K.png" medium="image"/>
-    </item>
-    <item>
-      <title>金車2027獨奏之夜 — 陸逸軒鋼琴獨奏會</title>
-      <link>https://www.opentix.life/event/2114340307123310592</link>
-      <guid isPermaLink="false">8d9148335bbb02bd651671d6a66c3184</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
-      <description>🎭 類別：音樂
-📅 演出時間：2027/01/02 19:30
-📍 城市：臺北
-🎟 票價：$800 - $3,600
-👶 限制：6歲以上</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17938615294196q9WbUYCmd.jpeg&quot; alt=&quot;金車2027獨奏之夜 — 陸逸軒鋼琴獨奏會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
-📅 演出時間：2027/01/02 19:30
-📍 城市：臺北
-🎟 票價：$800 - $3,600
-👶 限制：6歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2114340307123310592&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/17938615294196q9WbUYCmd.jpeg" medium="image"/>
-    </item>
-    <item>
-      <title>職男人生3-達成激笑</title>
-      <link>https://www.opentix.life/event/2115367404998193153</link>
-      <guid isPermaLink="false">a0ad5732324ecd9f16619e51cfbf3409</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
+      <title>面白放送</title>
+      <link>https://www.opentix.life/event/2117569156841312257</link>
+      <guid isPermaLink="false">a364e30388988df757bc03e0e12dc615</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
       <description>🎭 類別：戲劇
-📅 演出期間：2027/02/19 19:30 ～ 2027/03/07 16:40（共 7 場）
-📍 城市：臺北、高雄
-🎟 票價：$600 - $1,400
+📅 演出時間：2026/11/25 19:30
+📍 城市：臺北
+🎟 票價：$500
 👶 限制：輔導級</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg&quot; alt=&quot;職男人生3-達成激笑&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
-📅 演出期間：2027/02/19 19:30 ～ 2027/03/07 16:40（共 7 場）
-📍 城市：臺北、高雄
-🎟 票價：$600 - $1,400
-👶 限制：輔導級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2115367404998193153&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg" medium="image"/>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17738254760807EzFlNeHSQ.jpeg&quot; alt=&quot;面白放送&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出時間：2026/11/25 19:30
+📍 城市：臺北
+🎟 票價：$500
+👶 限制：輔導級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117569156841312257&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17738254760807EzFlNeHSQ.jpeg" medium="image"/>
     </item>
     <item>
-      <title>重生 布袋戲音樂劇</title>
-      <link>https://www.opentix.life/event/2117448495120871425</link>
-      <guid isPermaLink="false">bdc69f5d01b0385616802327950a172e</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
-      <description>🎭 類別：戲劇
-📅 演出時間：2027/01/10 14:00
-📍 城市：嘉義
-🎟 票價：$250 - $350
+      <title>卡卡村卡牌展</title>
+      <link>https://www.opentix.life/event/2118515615209103361</link>
+      <guid isPermaLink="false">2dc78ecf505a857a8012cd13afee9224</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：展覽
+📅 演出期間：2026/12/19 10:00 ～ 2026/12/20 20:00（共 2 場）
+📍 城市：高雄
+🎟 票價：$250
 👶 限制：普遍級</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793673711391jsuKPlM4EN.jpeg&quot; alt=&quot;重生 布袋戲音樂劇&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
-📅 演出時間：2027/01/10 14:00
-📍 城市：嘉義
-🎟 票價：$250 - $350
-👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117448495120871425&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/1793673711391jsuKPlM4EN.jpeg" medium="image"/>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793927382207fjIRFs8BtE.jpeg&quot; alt=&quot;卡卡村卡牌展&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：展覽
+📅 演出期間：2026/12/19 10:00 ～ 2026/12/20 20:00（共 2 場）
+📍 城市：高雄
+🎟 票價：$250
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118515615209103361&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793927382207fjIRFs8BtE.jpeg" medium="image"/>
     </item>
     <item>
-      <title>狂美《宮崎駿動畫配樂II》交響音樂會-2027燦爛續作、封箱倒數</title>
-      <link>https://www.opentix.life/event/2112827249197789184</link>
-      <guid isPermaLink="false">8130acb94c5198d346c0579276e469d7</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
-      <description>🎭 類別：音樂
-📅 演出期間：2027/02/26 19:30 ～ 2027/04/11 16:50（共 13 場）
-📍 城市：臺中、高雄、桃園、臺北、苗栗、嘉義、臺南
-🎟 票價：$500 - $2,600
-👶 限制：7歲以上</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793344507565r0f9uZE7B8.jpeg&quot; alt=&quot;狂美《宮崎駿動畫配樂II》交響音樂會-2027燦爛續作、封箱倒數&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
-📅 演出期間：2027/02/26 19:30 ～ 2027/04/11 16:50（共 13 場）
-📍 城市：臺中、高雄、桃園、臺北、苗栗、嘉義、臺南
-🎟 票價：$500 - $2,600
-👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2112827249197789184&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/1793344507565r0f9uZE7B8.jpeg" medium="image"/>
+      <title>2027寶寶互動劇場：《聲音長出來了》</title>
+      <link>https://www.opentix.life/event/2117856354799542273</link>
+      <guid isPermaLink="false">b2e28e97650f3ae186212f04e523d55c</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：親子
+📅 演出期間：2027/01/01 14:00 ～ 2027/01/01 16:40（共 2 場）
+📍 城市：屏東
+🎟 票價：$400
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/default/programInfoDefault.png&quot; alt=&quot;2027寶寶互動劇場：《聲音長出來了》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：親子
+📅 演出期間：2027/01/01 14:00 ～ 2027/01/01 16:40（共 2 場）
+📍 城市：屏東
+🎟 票價：$400
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117856354799542273&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/default/programInfoDefault.png" medium="image"/>
     </item>
     <item>
-      <title>溫金龍二胡樂團2027年度巡演   琴深往事浮生夢</title>
-      <link>https://www.opentix.life/event/2115972885164449793</link>
-      <guid isPermaLink="false">da63891aafe588001ac20c2bcbd3ec02</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
+      <title>國立臺灣藝術大學戲劇學系進修學士班113級班級展演《瘋狂年代》</title>
+      <link>https://www.opentix.life/event/2117594637315022849</link>
+      <guid isPermaLink="false">68ba3cb431c8a596b09f54e6e066fc85</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出期間：2027/01/08 19:00 ～ 2027/01/10 16:00（共 4 場）
+📍 城市：新北
+🎟 票價：$550
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793708781291LCZ7XcnToJ.png&quot; alt=&quot;國立臺灣藝術大學戲劇學系進修學士班113級班級展演《瘋狂年代》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/01/08 19:00 ～ 2027/01/10 16:00（共 4 場）
+📍 城市：新北
+🎟 票價：$550
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117594637315022849&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793708781291LCZ7XcnToJ.png" medium="image"/>
+    </item>
+    <item>
+      <title>《新境》Dr. Blue 口琴音樂會</title>
+      <link>https://www.opentix.life/event/2117090876064763905</link>
+      <guid isPermaLink="false">eb693bf6697d9085c5aa23f1be04d9f7</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
       <description>🎭 類別：音樂
-📅 演出期間：2027/04/25 19:30 ～ 2027/06/11 21:30（共 3 場）
-📍 城市：臺北、高雄、臺中
-🎟 票價：$1,000 - $3,500
+📅 演出時間：2027/01/13 19:00
+📍 城市：臺北
+🎟 票價：$500 - $800
 👶 限制：4歲以上</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793780969182DK0FWTn0Jl.jpeg&quot; alt=&quot;温金龍二胡樂團2027年度巡演   琴深往事浮生夢&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
-📅 演出期間：2027/04/25 19:30 ～ 2027/06/11 21:30（共 3 場）
-📍 城市：臺北、高雄、臺中
-🎟 票價：$1,000 - $3,500
-👶 限制：4歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2115972885164449793&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/1793780969182DK0FWTn0Jl.jpeg" medium="image"/>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794247344372h875oZRyx3.png&quot; alt=&quot;《新境》Dr. Blue 口琴音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/01/13 19:00
+📍 城市：臺北
+🎟 票價：$500 - $800
+👶 限制：4歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117090876064763905&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794247344372h875oZRyx3.png" medium="image"/>
     </item>
     <item>
-      <title>2027亞洲國際文化藝術音樂盛典</title>
-      <link>https://www.opentix.life/event/2118581126929088513</link>
-      <guid isPermaLink="false">ef9742c69b7cf6e555cb5207296d73c7</guid>
-      <pubDate>Thu, 12 Nov 2026 21:29:57 +0800</pubDate>
+      <title>2027 安寧鋼琴獨奏會</title>
+      <link>https://www.opentix.life/event/2117913779421556737</link>
+      <guid isPermaLink="false">bd31051681dbe5c2184b9aa7db2d1960</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出期間：2027/02/13 19:30 ～ 2027/02/14 21:30（共 2 場）
+📍 城市：臺北、臺中
+🎟 票價：$600 - $3,600
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794803812324NWEfO0FGUt.jpeg&quot; alt=&quot;2027 安寧鋼琴獨奏會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出期間：2027/02/13 19:30 ～ 2027/02/14 21:30（共 2 場）
+📍 城市：臺北、臺中
+🎟 票價：$600 - $3,600
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117913779421556737&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794803812324NWEfO0FGUt.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》</title>
+      <link>https://www.opentix.life/event/2109887213972832257</link>
+      <guid isPermaLink="false">3b0b5db23ad1cc61be787a1c0fed73f4</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
       <description>🎭 類別：戲劇
-📅 演出時間：2027/04/30 16:00
-📍 城市：臺北
-🎟 票價：$3,000
+📅 演出期間：2027/03/06 14:30 ～ 2027/03/07 16:10（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793086768272rJHeHR1VeZ.png&quot; alt=&quot;【2027戲曲新秀專場舞臺】後場作戲《出塵入凡—陳芸楚小旦專場》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/03/06 14:30 ～ 2027/03/07 16:10（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2109887213972832257&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793086768272rJHeHR1VeZ.png" medium="image"/>
+    </item>
+    <item>
+      <title>2027焦點舞團《狂花》</title>
+      <link>https://www.opentix.life/event/2117523620981477377</link>
+      <guid isPermaLink="false">b209c51ce6646122a10d786c1482a77f</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：舞蹈
+📅 演出期間：2027/03/19 19:30 ～ 2027/04/24 16:30（共 7 場）
+📍 城市：臺北、臺中、嘉義、高雄
+🎟 票價：$400 - $1,200
 👶 限制：普遍級</description>
-      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/179421691817458YM5rF2n1.jpeg&quot; alt=&quot;2027亞洲國際文化藝術音樂盛典&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
-📅 演出時間：2027/04/30 16:00
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794187596209HLWVop3Got.jpeg&quot; alt=&quot;2027焦點舞團《狂花》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：舞蹈
+📅 演出期間：2027/03/19 19:30 ～ 2027/04/24 16:30（共 7 場）
+📍 城市：臺北、臺中、嘉義、高雄
+🎟 票價：$400 - $1,200
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117523620981477377&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794187596209HLWVop3Got.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>【2027戲曲新秀專場舞臺】燕玲戲劇團《韓信設窖安軍心》</title>
+      <link>https://www.opentix.life/event/2112491789982539777</link>
+      <guid isPermaLink="false">002160e1081dbbe6f5fa346d406f1e9c</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出期間：2027/03/20 14:30 ～ 2027/03/21 16:20（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17930867018295IPfQg6cIh.jpeg&quot; alt=&quot;【2027戲曲新秀專場舞臺】燕玲戲劇團《韓信設窖安軍心》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/03/20 14:30 ～ 2027/03/21 16:20（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2112491789982539777&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17930867018295IPfQg6cIh.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>【2027戲曲新秀專場舞臺】當代傳奇劇場《姚期》</title>
+      <link>https://www.opentix.life/event/2113554081661919233</link>
+      <guid isPermaLink="false">e2baafb145accd9915567e5bdfd20c3e</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出期間：2027/04/10 14:30 ～ 2027/04/11 16:00（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793777864187hZhD6H004v.jpeg&quot; alt=&quot;【2027戲曲新秀專場舞臺】當代傳奇劇場《姚期》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/04/10 14:30 ～ 2027/04/11 16:00（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2113554081661919233&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793777864187hZhD6H004v.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>【2027戲曲新秀專場舞臺】烏貓戲出《白賊七》</title>
+      <link>https://www.opentix.life/event/2113561906438021120</link>
+      <guid isPermaLink="false">a0ef3d32297c6aab77793f1b06881e39</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出期間：2027/04/17 14:30 ～ 2027/04/18 16:25（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793068405712dI12byD1k8.jpeg&quot; alt=&quot;【2027戲曲新秀專場舞臺】烏貓戲出《白賊七》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/04/17 14:30 ～ 2027/04/18 16:25（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2113561906438021120&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793068405712dI12byD1k8.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>【2027戲曲新秀專場舞臺】薪傳歌仔戲劇團《封神榜．文王食子》</title>
+      <link>https://www.opentix.life/event/2113566343072129025</link>
+      <guid isPermaLink="false">a1df5b29405ccb494a021134427b51e3</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出期間：2027/04/24 14:30 ～ 2027/04/25 16:30（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793086493192ruWhXB45i1.png&quot; alt=&quot;【2027戲曲新秀專場舞臺】薪傳歌仔戲劇團《封神榜．文王食子》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出期間：2027/04/24 14:30 ～ 2027/04/25 16:30（共 2 場）
+📍 城市：高雄
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2113566343072129025&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793086493192ruWhXB45i1.png" medium="image"/>
+    </item>
+    <item>
+      <title>張正傑親子音樂會</title>
+      <link>https://www.opentix.life/event/2118157069073866753</link>
+      <guid isPermaLink="false">0d67a737d26e3950c2cdf1bfab1e066a</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：親子
+📅 演出時間：2027/05/09 19:30
 📍 城市：臺北
-🎟 票價：$3,000
-👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118581126929088513&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
-      <media:content url="https://s3.resource.opentix.life/upload/program/179421691817458YM5rF2n1.jpeg" medium="image"/>
+🎟 票價：$400
+👶 限制：3歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794538149044RO1gibQOfO.jpeg&quot; alt=&quot;張正傑親子音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：親子
+📅 演出時間：2027/05/09 19:30
+📍 城市：臺北
+🎟 票價：$400
+👶 限制：3歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118157069073866753&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794538149044RO1gibQOfO.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>樂舞共鳴：世界名曲饗宴</title>
+      <link>https://www.opentix.life/event/2120044825778409472</link>
+      <guid isPermaLink="false">d8b4f67f644df832c11b46e2992d6764</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/11/29 14:00
+📍 城市：新北
+🎟 票價：$1,600
+👶 限制：2歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17942928969927UupjUdo6U.jpeg&quot; alt=&quot;樂舞共鳴：世界名曲饗宴&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/11/29 14:00
+📍 城市：新北
+🎟 票價：$1,600
+👶 限制：2歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2120044825778409472&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17942928969927UupjUdo6U.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>力晶美學藝堂 次女高音喬伊斯．狄杜娜朵座談會</title>
+      <link>https://www.opentix.life/event/2118576260634673152</link>
+      <guid isPermaLink="false">f9d1c4d7fce7adfbb3e69dd3d72d8959</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/05 14:00
+📍 城市：臺北
+🎟 票價：$200
+👶 限制：6歲</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793925895363lZ385xGQKt.jpeg&quot; alt=&quot;力晶美學藝堂 次女高音喬伊斯．狄杜娜朵座談會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/05 14:00
+📍 城市：臺北
+🎟 票價：$200
+👶 限制：6歲&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118576260634673152&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793925895363lZ385xGQKt.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>吟風踏歌~台北巿樂友合唱團62週年音樂會</title>
+      <link>https://www.opentix.life/event/2107665720462565377</link>
+      <guid isPermaLink="false">687d833429d705e50044ebf9551e2fe2</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/09 19:30
+📍 城市：新北
+🎟 票價：$400 - $800
+👶 限制：6歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1791362955056gqVa7yeauw.jpeg&quot; alt=&quot;吟風踏歌~台北巿樂友合唱團62週年音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/09 19:30
+📍 城市：新北
+🎟 票價：$400 - $800
+👶 限制：6歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2107665720462565377&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1791362955056gqVa7yeauw.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>《顏世昌反奸》</title>
+      <link>https://www.opentix.life/event/2117895473478856705</link>
+      <guid isPermaLink="false">35799d0cd87502f866afd74908a32153</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出時間：2026/12/12 14:30
+📍 城市：彰化
+🎟 票價：$200
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793780519393tAV75weDa2.jpeg&quot; alt=&quot;《顏世昌反奸》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出時間：2026/12/12 14:30
+📍 城市：彰化
+🎟 票價：$200
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117895473478856705&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793780519393tAV75weDa2.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>奏樂·節律 2026聲納年度音樂會宜蘭合唱寓教於樂系列4</title>
+      <link>https://www.opentix.life/event/2105588417772429313</link>
+      <guid isPermaLink="false">c019dd97f177c8544859fb7c0e726b04</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/12 19:30
+📍 城市：宜蘭
+🎟 票價：$200 - $500
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1791425344023D7lSIGjTYx.png&quot; alt=&quot;奏樂·節律 2026聲納年度音樂會宜蘭合唱寓教於樂系列4&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/12 19:30
+📍 城市：宜蘭
+🎟 票價：$200 - $500
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2105588417772429313&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1791425344023D7lSIGjTYx.png" medium="image"/>
+    </item>
+    <item>
+      <title>《黎明之詩：愛與自由》方舟藝術2026樂季音樂會</title>
+      <link>https://www.opentix.life/event/2118635262817185792</link>
+      <guid isPermaLink="false">05f4e51dcb1a362f34939e9ed494e1a9</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/12 19:30
+📍 城市：臺北
+🎟 票價：$300
+👶 限制：6歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793956838709sKFQX2YrOz.png&quot; alt=&quot;《黎明之詩：愛與自由》方舟藝術2026樂季音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/12 19:30
+📍 城市：臺北
+🎟 票價：$300
+👶 限制：6歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118635262817185792&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793956838709sKFQX2YrOz.png" medium="image"/>
+    </item>
+    <item>
+      <title>林佳鋐2026鋼琴獨奏會</title>
+      <link>https://www.opentix.life/event/2107375075751231488</link>
+      <guid isPermaLink="false">91a205025fc2eef041795e08e5627c5a</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/13 19:30
+📍 城市：臺北
+🎟 票價：$500 - $1,600
+👶 限制：6歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794300434421lqdcIDHxpD.jpeg&quot; alt=&quot;林佳鋐2026鋼琴獨奏會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/13 19:30
+📍 城市：臺北
+🎟 票價：$500 - $1,600
+👶 限制：6歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2107375075751231488&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794300434421lqdcIDHxpD.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>《人聲之書：合唱的藝術時光》</title>
+      <link>https://www.opentix.life/event/2117526901913120769</link>
+      <guid isPermaLink="false">3fd3295fad5b03280b38b53d52f544b9</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/14 19:30
+📍 城市：高雄
+🎟 票價：$400 - $1,600
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/default/programInfoDefault.png&quot; alt=&quot;《人聲之書：合唱的藝術時光》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/14 19:30
+📍 城市：高雄
+🎟 票價：$400 - $1,600
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117526901913120769&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/default/programInfoDefault.png" medium="image"/>
+    </item>
+    <item>
+      <title>排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION</title>
+      <link>https://www.opentix.life/event/2114976362824007681</link>
+      <guid isPermaLink="false">fdf1ec3620a5920e7bb500bc7e8cef95</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：展覽
+📅 演出時間：2026/12/25 10:00
+📍 城市：臺北
+🎟 票價：$460
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793084393196vAZ0nQ8CEE.jpeg&quot; alt=&quot;排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：展覽
+📅 演出時間：2026/12/25 10:00
+📍 城市：臺北
+🎟 票價：$460
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2114976362824007681&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793084393196vAZ0nQ8CEE.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>達康.come演唱會《馬鹿と野郎》</title>
+      <link>https://www.opentix.life/event/2119686746614915073</link>
+      <guid isPermaLink="false">736a349bc329065ef8602baa9a74c4a5</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出期間：2026/12/25 19:30 ～ 2026/12/26 21:30（共 3 場）
+📍 城市：新北
+🎟 票價：$1,200 - $2,500
+👶 限制：12歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794373902880QqR8MdcZCt.jpeg&quot; alt=&quot;達康.come演唱會《馬鹿と野郎》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出期間：2026/12/25 19:30 ～ 2026/12/26 21:30（共 3 場）
+📍 城市：新北
+🎟 票價：$1,200 - $2,500
+👶 限制：12歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2119686746614915073&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794373902880QqR8MdcZCt.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>第五屆搞笑對抗賽-投打對決</title>
+      <link>https://www.opentix.life/event/2117574341575020545</link>
+      <guid isPermaLink="false">2333d7e9a0a513d50750a81fd9cefe26</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出時間：2026/12/26 19:30
+📍 城市：臺北
+🎟 票價：$1,000 - $1,500
+👶 限制：輔導級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794382550679VlbMbomXp2.jpeg&quot; alt=&quot;第五屆搞笑對抗賽-投打對決&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出時間：2026/12/26 19:30
+📍 城市：臺北
+🎟 票價：$1,000 - $1,500
+👶 限制：輔導級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117574341575020545&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794382550679VlbMbomXp2.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>Flutopia 長笛六重奏音樂會</title>
+      <link>https://www.opentix.life/event/2117508823277613056</link>
+      <guid isPermaLink="false">6c21dde00b251791bcd9be2a11db797e</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/30 19:30
+📍 城市：新北
+🎟 票價：$500 - $800
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793688381844P11QxvP8si.png&quot; alt=&quot;Flutopia 長笛六重奏音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/30 19:30
+📍 城市：新北
+🎟 票價：$500 - $800
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117508823277613056&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793688381844P11QxvP8si.png" medium="image"/>
+    </item>
+    <item>
+      <title>《從詩到歌：男高音的聲音旅程》</title>
+      <link>https://www.opentix.life/event/2118601205040037889</link>
+      <guid isPermaLink="false">5a1bc05bf9fd1a61960f5d52b762cc38</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/30 19:30
+📍 城市：高雄
+🎟 票價：$500
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794192511483ZA9nlf0GFF.png&quot; alt=&quot;《從詩到歌：男高音的聲音旅程》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/30 19:30
+📍 城市：高雄
+🎟 票價：$500
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118601205040037889&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794192511483ZA9nlf0GFF.png" medium="image"/>
+    </item>
+    <item>
+      <title>《半夜場｜跨線 禾禾×半線2027跨年音樂會》</title>
+      <link>https://www.opentix.life/event/2118599006344454145</link>
+      <guid isPermaLink="false">eb27c62ad858f00667c8ff0f43c75a4c</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2026/12/31 22:00
+📍 城市：臺北
+🎟 票價：$1,200
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793947937691Ak41wqtSIh.png&quot; alt=&quot;《半夜場｜跨線 禾禾×半線2027跨年音樂會》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2026/12/31 22:00
+📍 城市：臺北
+🎟 票價：$1,200
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118599006344454145&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793947937691Ak41wqtSIh.png" medium="image"/>
+    </item>
+    <item>
+      <title>《鋒劍．吞六國》</title>
+      <link>https://www.opentix.life/event/2118632825987301377</link>
+      <guid isPermaLink="false">fe0899f1f54cfc92a52d31752fec85f9</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：戲劇
+📅 演出時間：2027/01/02 19:30
+📍 城市：屏東
+🎟 票價：$350
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17942900027004KGoE6pjiS.png&quot; alt=&quot;《鋒劍．吞六國》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：戲劇
+📅 演出時間：2027/01/02 19:30
+📍 城市：屏東
+🎟 票價：$350
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118632825987301377&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17942900027004KGoE6pjiS.png" medium="image"/>
+    </item>
+    <item>
+      <title>絢麗系列 — 馬洛費耶夫鋼琴獨奏會</title>
+      <link>https://www.opentix.life/event/2116506394101301249</link>
+      <guid isPermaLink="false">d460ec3d9769be9ca90ea4916831306a</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/01/05 19:30
+📍 城市：臺北
+🎟 票價：$800 - $3,000
+👶 限制：6歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793863540916iaCWbl3utt.jpeg&quot; alt=&quot;絢麗系列 — 馬洛費耶夫鋼琴獨奏會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/01/05 19:30
+📍 城市：臺北
+🎟 票價：$800 - $3,000
+👶 限制：6歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2116506394101301249&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793863540916iaCWbl3utt.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>政大管樂團115學年上學期期末公演《未竟之光》</title>
+      <link>https://www.opentix.life/event/2118198201363218433</link>
+      <guid isPermaLink="false">1c57406d8c12e91301e5b6fead1bc698</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/01/07 19:30
+📍 城市：新北
+🎟 票價：$500
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17944630833412z9MOKRQUU.png&quot; alt=&quot;政大管樂團115學年上學期期末公演《未竟之光》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/01/07 19:30
+📍 城市：新北
+🎟 票價：$500
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118198201363218433&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17944630833412z9MOKRQUU.png" medium="image"/>
+    </item>
+    <item>
+      <title>文山劇場2027年《親子玩藝》活動系列</title>
+      <link>https://www.opentix.life/event/2120402465031839745</link>
+      <guid isPermaLink="false">7763962ed10286237084cafc00a41f8d</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：親子
+📅 演出期間：2027/01/09 10:00 ～ 2027/03/20 11:40（共 12 場）
+📍 城市：臺北
+🎟 票價：$200
+👶 限制：孩童4至8歲(含)</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794381736048cARIgX8QlG.jpeg&quot; alt=&quot;文山劇場2027年《親子玩藝》活動系列&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：親子
+📅 演出期間：2027/01/09 10:00 ～ 2027/03/20 11:40（共 12 場）
+📍 城市：臺北
+🎟 票價：$200
+👶 限制：孩童4至8歲(含)&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2120402465031839745&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794381736048cARIgX8QlG.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>給孩子們的室內樂——木韻悠揚</title>
+      <link>https://www.opentix.life/event/2118628850600804353</link>
+      <guid isPermaLink="false">42020cce4b0ac8c102f9ea4ba017f807</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：親子
+📅 演出期間：2027/01/09 13:30 ～ 2027/01/16 14:55（共 3 場）
+📍 城市：臺中、臺北
+🎟 票價：$650 - $950
+👶 限制：2歲以上，12 歲以下須乙位成年陪同參與</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17939552023403GFyExuCJn.png&quot; alt=&quot;給孩子們的室內樂——木韻悠揚&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：親子
+📅 演出期間：2027/01/09 13:30 ～ 2027/01/16 14:55（共 3 場）
+📍 城市：臺中、臺北
+🎟 票價：$650 - $950
+👶 限制：2歲以上，12 歲以下須乙位成年陪同參與&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118628850600804353&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17939552023403GFyExuCJn.png" medium="image"/>
+    </item>
+    <item>
+      <title>十鼓藝術季-2027魔法夜祭二 神之島</title>
+      <link>https://www.opentix.life/event/2118227745058304001</link>
+      <guid isPermaLink="false">2f4f7f65253f172d9539238875b69136</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/01/16 19:30
+📍 城市：臺南
+🎟 票價：$2,000 - $3,500
+👶 限制：普遍級</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/17947951782167tgre1jcMo.png&quot; alt=&quot;十鼓藝術季-2027魔法夜祭二 神之島&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/01/16 19:30
+📍 城市：臺南
+🎟 票價：$2,000 - $3,500
+👶 限制：普遍級&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2118227745058304001&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/17947951782167tgre1jcMo.png" medium="image"/>
+    </item>
+    <item>
+      <title>《滿城花事》桃園市國樂團2027臺灣歌劇</title>
+      <link>https://www.opentix.life/event/2119370738373636096</link>
+      <guid isPermaLink="false">cb360c392b13ce6f2eb1a9de16fcc550</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/01/17 14:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794365927650gcgrDU8MsN.png&quot; alt=&quot;《滿城花事》桃園市國樂團2027臺灣歌劇&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/01/17 14:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2119370738373636096&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794365927650gcgrDU8MsN.png" medium="image"/>
+    </item>
+    <item>
+      <title>CUBE BAND 2027當代作曲家專場《Coalesce》</title>
+      <link>https://www.opentix.life/event/2117080588855042049</link>
+      <guid isPermaLink="false">a237f6c1cc8e3801464d45a398d82c13</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出期間：2027/01/29 19:30 ～ 2027/01/30 15:55（共 2 場）
+📍 城市：臺北
+🎟 票價：$1,200 - $2,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794211443723hhTAEM6UJ8.png&quot; alt=&quot;CUBE BAND 2027當代作曲家專場《Coalesce》&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出期間：2027/01/29 19:30 ～ 2027/01/30 15:55（共 2 場）
+📍 城市：臺北
+🎟 票價：$1,200 - $2,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2117080588855042049&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794211443723hhTAEM6UJ8.png" medium="image"/>
+    </item>
+    <item>
+      <title>當貝森朵夫遇見胡琴－維也納鋼琴、大提琴與二胡三重奏</title>
+      <link>https://www.opentix.life/event/2112449348419219457</link>
+      <guid isPermaLink="false">babc9242c3e4479a9633bbcd354a9006</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出期間：2027/02/18 19:30 ～ 2027/02/25 16:30（共 4 場）
+📍 城市：臺北、臺中、高雄、臺南
+🎟 票價：$800 - $2,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1792557722095EN5wIJ4ynB.png&quot; alt=&quot;當貝森朵夫遇見胡琴－維也納鋼琴、大提琴與二胡三重奏&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出期間：2027/02/18 19:30 ～ 2027/02/25 16:30（共 4 場）
+📍 城市：臺北、臺中、高雄、臺南
+🎟 票價：$800 - $2,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2112449348419219457&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1792557722095EN5wIJ4ynB.png" medium="image"/>
+    </item>
+    <item>
+      <title>德奥靈魂與斯拉夫之春－帕維爾．卡奇諾夫鋼琴獨奏會</title>
+      <link>https://www.opentix.life/event/2115286399485198336</link>
+      <guid isPermaLink="false">70ea4a991383fd8f00b601229fa50b94</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出期間：2027/02/19 19:30 ～ 2027/02/28 21:30（共 4 場）
+📍 城市：臺北、臺南、高雄、臺中
+🎟 票價：$1,000 - $2,500
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1793172301019e9VZgZJpEe.png&quot; alt=&quot;德奥靈魂與斯拉夫之春－帕維爾．卡奇諾夫鋼琴獨奏會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出期間：2027/02/19 19:30 ～ 2027/02/28 21:30（共 4 場）
+📍 城市：臺北、臺南、高雄、臺中
+🎟 票價：$1,000 - $2,500
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2115286399485198336&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1793172301019e9VZgZJpEe.png" medium="image"/>
+    </item>
+    <item>
+      <title>《和鳴・迎春》桃園市國樂團新春音樂會</title>
+      <link>https://www.opentix.life/event/2120153352416075777</link>
+      <guid isPermaLink="false">c6421cc6c63284696d1921cec1c5fcee</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/02/20 19:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794366032468zuYldrw3Sj.png&quot; alt=&quot;《和鳴・迎春》桃園市國樂團新春音樂會&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/02/20 19:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2120153352416075777&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794366032468zuYldrw3Sj.png" medium="image"/>
+    </item>
+    <item>
+      <title>《青鋒初鳴》桃園之星．芽綠迎風 VIII</title>
+      <link>https://www.opentix.life/event/2120161491588341761</link>
+      <guid isPermaLink="false">14c679bc07d181400ad26cc183fc2ff3</guid>
+      <pubDate>Mon, 16 Nov 2026 21:28:30 +0800</pubDate>
+      <description>🎭 類別：音樂
+📅 演出時間：2027/03/28 14:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上</description>
+      <content:encoded>&lt;img src=&quot;https://s3.resource.opentix.life/upload/program/1794366005149bG6uGH5I3b.png&quot; alt=&quot;《青鋒初鳴》桃園之星芽綠迎風 VIII&quot; style=&quot;max-width:100%&quot;/&gt;&lt;br/&gt;&lt;pre&gt;🎭 類別：音樂
+📅 演出時間：2027/03/28 14:30
+📍 城市：桃園
+🎟 票價：$300 - $1,000
+👶 限制：7歲以上&lt;/pre&gt;&lt;br/&gt;&lt;a href=&quot;https://www.opentix.life/event/2120161491588341761&quot;&gt;→ 查看詳情與購票&lt;/a&gt;</content:encoded>
+      <media:content url="https://s3.resource.opentix.life/upload/program/1794366005149bG6uGH5I3b.png" medium="image"/>
     </item>
   </channel>
 </rss>
